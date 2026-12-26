@@ -1,0 +1,10 @@
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+torch==2.14.1
+transformers==5.27.1
+datasets==3.3.2
+numpy==2.5.5
+matplotlib==3.11.2
+pillow==13.0.0
+tqdm==4.70.2
+ipykernel
